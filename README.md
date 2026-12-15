@@ -3,10 +3,12 @@
 
 Companion repository for **Ben Ullrich's** live AI CDMX year-end talk on **Tuesday, December 15, 2026 (6–8 PM CDMX)** at **Casa Rafael Galván (UAM), Roma Norte** + YouTube livestream.
 
-> **Coming live Tuesday, Dec 15 at 6:00 PM CDMX:**
-> The full slide deck (`.pdf`, `.pptx`, `.deckcraft`) and complete annotated `sources.md` will be published right here right before the talk begins.
->
-> *Las diapositivas completas y todas las fuentes anotadas se publicarán aquí mismo el martes 15 de diciembre a las 6:00 PM (hora CDMX).*
+## Slides & Sources
+
+- **[Slides (PDF)](./slides/pewdiepie-to-production.pdf)** — Best for viewing on mobile or desktop
+- **[Slides (PowerPoint / .pptx)](./slides/pewdiepie-to-production.pptx)**
+- **[Slides (DeckCraft / .deckcraft)](./slides/pewdiepie-to-production.deckcraft)**
+- **[Full Annotated Sources (sources.md)](./sources.md)**
 
 ---
 
